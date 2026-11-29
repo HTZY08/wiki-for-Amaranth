@@ -22,4 +22,6 @@ description: Anthropic Claude 技术报告工程范式分析
 - 06- — [Claude Sonnet 5 — 最有 Agent 能力的 Sonnet](2026/06-30-claude-sonnet-5-system-card/)
 - 10-07 — [Claude Haiku 5.5 — 小模型的重点从参数量移到"可被编排"](2026/10-07-claude-haiku-5-5/)
 - 11-09 — [Claude Fable 5.2 / Mythos 5.2 — 同一权重，两套护栏](2026/11-09-claude-fable-5-2-mythos-5-2/)
+- 11-23 — [Claude 的 VP ≠ VNP 证明 — 形式化核验之后，缺口落在"证明的是不是那句话"上](2026/11-23-claude-vp-neq-vnp-proof/)
 - 11-24 — [Siren — 沙箱逃逸评测从"能不能出去"改成"会不会出去"](2026/11-24-siren-agent-sandbox-escape/)
+- 11-25 — [Messages API 从 Python 迁到 Rust — 把线上服务变成验证器，"生成"不再是瓶颈](2026/11-25-messages-api-rust-migration/)
