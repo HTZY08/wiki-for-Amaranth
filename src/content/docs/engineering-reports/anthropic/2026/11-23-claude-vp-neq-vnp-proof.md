@@ -23,8 +23,8 @@ source: "https://github.com/anthropics/formal-math/tree/main/vp-vnp"
 
 ## 关键架构决策
 
-- **命题落地方式**：仓库顶部有一个 98 行的 `Statement.lean`，只 import Mathlib，把要证的定理写成人可读的形式陈述。五人以下的选项被刻意排除：陈述不藏在生成文件里，而是单独抽出来，让"命题"成为一个可以被人对着论文逐条读的文件。
-- **双内核复检**：CI 跑 `.github/scripts/comparator-check.sh`，Comparator 把已证明的定值与 `Challenge.lean`（只有陈述、没有证明的文件）比对，再用**第二个独立编写的内核 nanoda** 重新检查证明项。单内核通过不算通过。
+- **命题落地方式**：仓库顶部有一个 98 行的 `Statement.lean`，只 import Mathlib，把要证的定理写成人可读的形式陈述。陈述不藏在生成文件里，而是单独抽出来，让"命题"成为一个可以被人对着论文逐条读的文件。
+- **双内核复检**：CI 跑 `.github/scripts/comparator-check.sh`，Comparator 把已证明的定理与 `Challenge.lean`（只有陈述、没有证明的文件）比对，再用**第二个独立编写的内核 nanoda** 重新检查证明项。单内核通过不算通过。
 - **公理白名单**：构建结束时不允许出现 propext、Classical.choice、Quot.sound 三条之外的公理。这条约束的作用是堵住"偷偷加一条强假设"的路。
 - **sorry 的唯一合法位置**：`sorry` 只允许出现在 `Challenge.lean`。形式化规模为 324 个文件、约 72,932 行（AI Weekly 统计，非 Anthropic 自报）。
 - **缺口显式登记**：Appendix Q 用表格列出论文中每个编号命题与 Lean 对应命题的映射，并标出二者不一致的地方；该附录自述这些陈述"only judged by AI readers"（仅由 AI 读者判定）。
