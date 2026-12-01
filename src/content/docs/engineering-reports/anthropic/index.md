@@ -25,3 +25,4 @@ description: Anthropic Claude 技术报告工程范式分析
 - 11-23 — [Claude 的 VP ≠ VNP 证明 — 形式化核验之后，缺口落在"证明的是不是那句话"上](2026/11-23-claude-vp-neq-vnp-proof/)
 - 11-24 — [Siren — 沙箱逃逸评测从"能不能出去"改成"会不会出去"](2026/11-24-siren-agent-sandbox-escape/)
 - 11-25 — [Messages API 从 Python 迁到 Rust — 把线上服务变成验证器，"生成"不再是瓶颈](2026/11-25-messages-api-rust-migration/)
+- 11-23 — [回到神经元基 — 把 neuron 当"上下文门控的 steering vector"，用 J-lens 读它写了什么](2026/11-23-neuron-basis-interpretability/)
