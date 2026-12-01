@@ -68,7 +68,7 @@ source: "https://alignment.anthropic.com/2026/neuron-basis-theory"
 
 **基稳定性**：把输出向量搬到别的层注入，在**模型最后十分之一下之前**，indirect 向量在 90–98% 的 concept-layer 对上比同幅度随机方向更能提高目标词概率，direct 向量是 93–99.6%。概念看起来逐层变化，是因为**不同层加的是同一概念的不同侧面**——moon 在 Llama-3.1-8B 里的各层 neuron 分别读出"moon 本身、夜、月牙、太空旅行、天空"，这些输出向量近乎正交，各侧面向量对自己 readout 词提升是其他侧面的 1.5–2.7 倍。
 
-**事实分布**：Llama-3.1-8B 上追踪 18 个事实（Tom Brady→football、Jaromir Jagr→hockey、珍·爱、百年孤独、opencv-python→cv2 等）。结论是"分布但可读"：多数答案有多条 recall 路径，所以改掉一个事实通常要动很多 neuron（每个事实涉及约 8–16 个相关 neuron，含相关性和伴随概念）；**但只移除可解释的、与该事实相关或相关的 neuron 就足以让事实答错**。Jaromir Jagr 那条最典型：Czech、winter、Canada、Pittsburgh、NHL 这些概念 neuron 一起构成答案路径。
+**事实分布**：Llama-3.1-8B 上追踪 18 个事实（Tom Brady→football、Jaromir Jagr→hockey、珍·爱、百年孤独、opencv-python→cv2 等）。结论是"分布但可读"：多数答案有多条 recall 路径，所以改掉一个事实通常要动很多 neuron（单个事实涉及的相关 neuron 数从个位数到 16 个不等：pymupdf 1 个、pillow 3 个、Jerry Rice 16 个）；**但只移除可解释的、与该事实相关或相关的 neuron 就足以让事实答错**。Jaromir Jagr 那条最典型：Czech、winter、Canada、Pittsburgh、NHL 这些概念 neuron 一起构成答案路径。
 
 ### Part 2：零样本安全应用
 
