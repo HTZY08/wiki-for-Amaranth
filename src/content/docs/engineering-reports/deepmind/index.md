@@ -26,3 +26,4 @@ description: Google DeepMind 技术报告工程范式分析
 - 11-10 — [AlphaProof Code — 把验证瓶颈从“人写证明”改成“人审 1%”](2026/11-10-alphaproof-code-signal/)
 - 11-17 — [HardwareDx — 把机房维修做成图上节点分类，替掉每年重写的规则集](2026/11-17-hardwaredx-datacenter-graph-model/)
 - 11-19 — [Streaming DiLoCo in MaxText — 每步只同步一层，跨城训练的带宽地板从 85 Gbps 降到 1.3 Gbps](2026/11-19-streaming-diloco-maxtext/)
+- 11-23 — [用 AI 发现形式化验证的量子程序 — 跑不了就测不了，改用 Lean 证明代价](2026/11-23-formally-verified-quantum-programs/)

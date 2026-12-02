@@ -17,3 +17,4 @@ description: Mistral AI 技术报告工程范式分析
 - 10-06 — [Mistral Large 4（le Chonk）— 自建 3800 卡，赌可自主部署的前沿](2026/10-06-mistral-large-4-le-chonk/)
 - 10-27 — [Timestral — 用 token 角色代替掩码，把预测长度和上下文解耦](2026/10-27-timestral/)
 - 11-03 — [Mistral Large 4 技术报告 — 语言建模 loss 测不出长程 agent 能力](2026/11-03-mistral-large-4-technical-report/)
+- 11-30 — [Mistral Multimodal Embed（Clipstral）— 1.24B 三塔编码器，用多语言长文本检索换掉规模竞赛](2026/11-30-clipstral-multimodal-embed/)
