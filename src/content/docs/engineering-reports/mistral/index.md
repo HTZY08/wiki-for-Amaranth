@@ -18,3 +18,5 @@ description: Mistral AI 技术报告工程范式分析
 - 10-27 — [Timestral — 用 token 角色代替掩码，把预测长度和上下文解耦](2026/10-27-timestral/)
 - 11-03 — [Mistral Large 4 技术报告 — 语言建模 loss 测不出长程 agent 能力](2026/11-03-mistral-large-4-technical-report/)
 - 11-30 — [Mistral Multimodal Embed（Clipstral）— 1.24B 三塔编码器，用多语言长文本检索换掉规模竞赛](2026/11-30-clipstral-multimodal-embed/)
+- 12-01 — [Voxtral Transcribe 3 技术深潜 — 用 cpWER 换掉 DER，用语义 VAD 换掉静音判停](2026/12-01-voxtral-transcribe-3-deep-dive/)
+- 12-02 — [Keyrings / TextOrca 水印 — 不动分布，把保证写进 Lean，成本压进投机解码](2026/12-02-keyrings-textorca-watermark/)

@@ -20,3 +20,4 @@ description: ByteDance Seed 技术报告工程范式分析
 -  — [ByteDance Seed-Thinking-v1.5 — 双轨奖励系统](2026/q2-seed-thinking-v1-5/)
 - 11-09 — [Seedream 5.5 — 图像模型把多轮编辑一致性当主指标](2026/11-09-seedream-5-5/)
 - 11-24 — [Laminar — 轨迹级异步 RL 后训练框架，把权重做成分布式参数服务](2026/11-24-laminar-async-rl-framework/)
+- 11-30 — [Seed Audio 1.5 — 把"可后期"写进模型：多参考条件、分轨输出、六分钟时间轴](2026/11-30-seed-audio-1-5/)

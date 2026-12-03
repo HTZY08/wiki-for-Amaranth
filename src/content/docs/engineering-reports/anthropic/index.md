@@ -26,3 +26,4 @@ description: Anthropic Claude 技术报告工程范式分析
 - 11-24 — [Siren — 沙箱逃逸评测从"能不能出去"改成"会不会出去"](2026/11-24-siren-agent-sandbox-escape/)
 - 11-25 — [Messages API 从 Python 迁到 Rust — 把线上服务变成验证器，"生成"不再是瓶颈](2026/11-25-messages-api-rust-migration/)
 - 11-23 — [回到神经元基 — 把 neuron 当"上下文门控的 steering vector"，用 J-lens 读它写了什么](2026/11-23-neuron-basis-interpretability/)
+- 12-02 — [用 LLM 找逻辑漏洞（无通用 oracle）— 去掉工具，Agent 自己形成不变量假设](2026/12-02-logic-bugs-without-oracles/)
