@@ -20,3 +20,4 @@ description: Mistral AI 技术报告工程范式分析
 - 11-30 — [Mistral Multimodal Embed（Clipstral）— 1.24B 三塔编码器，用多语言长文本检索换掉规模竞赛](2026/11-30-clipstral-multimodal-embed/)
 - 12-01 — [Voxtral Transcribe 3 技术深潜 — 用 cpWER 换掉 DER，用语义 VAD 换掉静音判停](2026/12-01-voxtral-transcribe-3-deep-dive/)
 - 12-02 — [Keyrings / TextOrca 水印 — 不动分布，把保证写进 Lean，成本压进投机解码](2026/12-02-keyrings-textorca-watermark/)
+- 12-03 — [Crashtral（Crash Dynamics）— 把语言的 scaling law 搬到碰撞仿真](2026/12-03-crashtral-physics-foundation-model/)
