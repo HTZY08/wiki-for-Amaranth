@@ -25,3 +25,4 @@ description: Qwen 技术报告工程范式分析
 - 10-20 — [Qwen-Audio-3.1-ASR — 六阶段训练 + 说话人 token loss 重加权](2026/10-20-qwen-audio-3-1-asr/)
 - 11-24 — [Qwen-Image-HD — 把 4K 生成拆成 1K 局部预测，用有界历史替代全图重训](2026/11-24-qwen-image-hd/)
 - 11-30 — [Qwen-Audio-3.1-Live — 前台说、后台想，双流交织解决全双工](2026/11-30-qwen-audio-31-live/)
+- 12-04 — [Qwen4-35B-A3B — 30 层线性 + 10 层稀疏，把 1M 上下文做成单卡默认](2026/12-04-qwen4-35b-a3b-hybrid-linear-sparse/)
