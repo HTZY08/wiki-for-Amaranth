@@ -29,3 +29,4 @@ description: Google DeepMind 技术报告工程范式分析
 - 11-23 — [用 AI 发现形式化验证的量子程序 — 跑不了就测不了，改用 Lean 证明代价](2026/11-23-formally-verified-quantum-programs/)
 - 12-02 — [Gemini 4 Live / Live Translate — 把"让不让它开口"当成一等模型能力](2026/12-02-gemini-4-live/)
 - 12-01 — [CellGemma — 只预测 mean-shift 解释不掉的残差，基因名进词表](2026/12-01-cellgemma-residual-perturbation/)
+- 12-03 — [Cogentic 证明 Cohen–Lenstra 5-torsion — prover 群体 + 对抗验证 + 已验证账本](2026/12-03-cogentic-cohen-lenstra-proof/)

@@ -15,3 +15,4 @@ description: 小米 MiMo 技术报告工程范式分析
 - 07- — [MiMo-V2.5 全管线推理优化 — Hybrid SWA 工程极限](2026/07-20-mimo-v2-5-inference-optimization/)
 - 09-22 — [HySparse2 — 两级 KV 共享，让 prefill 在 self-decoder 之后退出](2026/09-22-hysparse2-two-level-kv-sharing/)
 - 10-08 — [MiMo-V2.6 — 把 RL 算力当主变量的全模态家族](2026/10-08-mimo-v2-6-rl-scaling/)
+- 12-02 — [Xiaomi-Robotics-U1 — 不筛数据、改数据：34B 自回归模型给机器人示范换场景](2026/12-02-xiaomi-robotics-u1-multiview-editing/)

@@ -21,3 +21,4 @@ description: OpenAI 技术报告工程范式分析
 - 11-24 — [GPT-6 蛋白设计 — 用通才模型接管流水线里的两段，湿实验 10.9% 命中率标定边界](2026/11-24-gpt-6-protein-biology/)
 - 11-24 — [矩阵乘法指数确为 9/4 — 把开放问题改造成评测集，用 Lean 当唯一闸门](2026/11-24-matrix-multiplication-nine-fourths/)
 - 12-03 — [How we measure alignment — 把对齐当成可观测性问题，三类证据的组合](2026/12-03-how-we-measure-alignment/)
+- 12-04 — [四维光滑 Poincaré 反例 — 把"产出论文"降级为"产出原始数据"，验证交给 Comparator](2026/12-04-smooth-poincare-four-spheres/)

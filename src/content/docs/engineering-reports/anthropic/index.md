@@ -29,3 +29,4 @@ description: Anthropic Claude 技术报告工程范式分析
 - 12-02 — [用 LLM 找逻辑漏洞（无通用 oracle）— 去掉工具，Agent 自己形成不变量假设](2026/12-02-logic-bugs-without-oracles/)
 - 12-03 — [用蜜标约束 Agent — 把「检测」改成「中断」，93% 越界在读取瞬间被掐断](2026/12-03-honeytokens-agent-containment/)
 - 12-04 — [给前沿限速该用哪个数字 — loss 的三个漏洞与替代度量组合](2026/12-04-measuring-capabilities-pacing-frontier/)
+- 11-30 — [格密码四篇论文与 Lean 4 形式化 — 可信度交给机器内核，不交给作者签名](2026/11-30-lattice-crypto-lean-formalization/)
