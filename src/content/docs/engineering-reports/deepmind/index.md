@@ -30,3 +30,6 @@ description: Google DeepMind 技术报告工程范式分析
 - 12-02 — [Gemini 4 Live / Live Translate — 把"让不让它开口"当成一等模型能力](2026/12-02-gemini-4-live/)
 - 12-01 — [CellGemma — 只预测 mean-shift 解释不掉的残差，基因名进词表](2026/12-01-cellgemma-residual-perturbation/)
 - 12-03 — [Cogentic 证明 Cohen–Lenstra 5-torsion — prover 群体 + 对抗验证 + 已验证账本](2026/12-03-cogentic-cohen-lenstra-proof/)
+- 12-01 — [MedGemma 2 — 不改基座架构，只换后训练分布：医疗 VLM 从问答推到工具调用](2026/12-01-medgemma-2-clinical-agent-models/)
+- 12-01 — [Antigravity 科学文献插件 — 抽取与引用核查拆成两个可度量能力，出处坐标做一等公民](2026/12-01-antigravity-scientific-literature-skills/)
+- 12-04 — [Formal Papers / PaperLib — 42 个年代分片仓 + megatheorem 私有公理，把"哪里可能错"做成可枚举](2026/12-04-formal-papers-paperlib-lean/)
