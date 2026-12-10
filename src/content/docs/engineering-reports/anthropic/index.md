@@ -32,3 +32,4 @@ description: Anthropic Claude 技术报告工程范式分析
 - 11-30 — [格密码四篇论文与 Lean 4 形式化 — 可信度交给机器内核，不交给作者签名](2026/11-30-lattice-crypto-lean-formalization/)
 - 12-03 — [可解释性团队优先级更新 — 从"画完整电路图"转向"白盒监控上线"，把可解释性当运维工具](2026/12-03-interpretability-priorities-whitebox-monitoring/)
 - 12-08 — [用 Claude 在公开天文档案里找到矮行星候选 — 科学发现拆成「人定标准、AI 穷举、专家验收」](2026/12-08-claude-dwarf-planet-archival-search/)
+- 12-09 — [多智能体治理的政治经济学 — 拿人类制度史当补丁库，最后发现最好的补丁是规则本身](2026/12-09-multi-agent-political-economy/)

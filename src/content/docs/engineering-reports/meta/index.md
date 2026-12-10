@@ -17,3 +17,4 @@ description: Meta FAIR 技术报告工程范式分析
 - 11-09 — [Muse Ember — 用旗舰蒸馏出一个"每任务一角四分"的执行层](2026/11-09-muse-ember/)
 - 11-13 — [Unbundling Multimodal Vision Encoding — 视觉需要自己的参数，不需要自己的预训练](2026/11-13-unbundling-multimodal-vision-encoding/)
 - 12-06 — [Mini-Frontier-Lab — 把「AI 能不能自己训模型」拆成 29 道 8 卡 3 到 14 小时的题，最强 agent 达成率 3.4%](2026/12-06-mini-frontier-lab-rsi-benchmark/)
+- 12-08 — [Muse Ember 1.1 — 不追分数的迭代：把长上下文的成本曲线压平，比涨 4 分值钱](2026/12-08-muse-ember-1-1-intelligence-efficiency/)
