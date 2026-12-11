@@ -34,3 +34,4 @@ description: Google DeepMind 技术报告工程范式分析
 - 12-01 — [Antigravity 科学文献插件 — 抽取与引用核查拆成两个可度量能力，出处坐标做一等公民](2026/12-01-antigravity-scientific-literature-skills/)
 - 12-04 — [Formal Papers / PaperLib — 42 个年代分片仓 + megatheorem 私有公理，把"哪里可能错"做成可枚举](2026/12-04-formal-papers-paperlib-lean/)
 - 12-08 — [Nano Banana 3 — 从「一次生成一张图」改成「一次编辑一层」，图像模型转向可编辑资产管线](2026/12-08-nano-banana-3-layered-editing/)
+- 12-10 — [Gemini Transcribe 1 / Live 1 — 音频族独立命名，ASR 拆成「实时电话线」与「8 小时批处理」两条产线](2026/12-10-gemini-transcribe-1/)
