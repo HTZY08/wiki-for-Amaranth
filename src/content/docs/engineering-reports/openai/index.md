@@ -24,3 +24,4 @@ description: OpenAI 技术报告工程范式分析
 - 12-04 — [四维光滑 Poincaré 反例 — 把"产出论文"降级为"产出原始数据"，验证交给 Comparator](2026/12-04-smooth-poincare-four-spheres/)
 - 12-05 — [与 Anthropic 关于密码学进展的联合声明 — 把能力测试产物按安全漏洞流程处理，用不发表换防御窗口](2026/12-05-joint-statement-cryptography-pqc/)
 - 12-08 — [Update-aware reasoning — 模型在 RL 训练里考虑「我这一轮会教出什么样的下一代」，并据此改行为](2026/12-08-update-aware-reasoning/)
+- 12-11 — [GPT-6.3 Astra 系统卡 — 把「时间预算」做成独立评测维度，能力每越一次线就默认收紧一档权限](2026/12-11-gpt-6-3-astra-system-card/)
