@@ -18,4 +18,5 @@ description: MiniMax 技术报告工程范式分析
 - 11-11 — [MiniMax H3-Image — 砍掉音频分支，把视频模型蒸馏成六步出图](2026/11-11-h3-image/)
 - 11-20 — [MiniMax MIM 密码分析 — 用“脚本能不能跑通”当唯一评分函数](2026/11-20-mim-automated-cryptanalysis/)
 - 12-03 — [MiniMax-M4 — 2.74T 跑在算力只有 GB300 13% 的卡上](2026/12-03-minimax-m4-msa2-mopd-compute-constraints/)
+- 12-06 — [MFlashKV — 把 KV Cache 从显存里的数据结构降级成分层存储问题，删掉数据路径上的 CPU](2026/12-06-mflashkv-ssd-kv-cache-engine/)
 - 12-08 — [MiniMax Code — 同一个 M4 换八层壳，token 差 2.8 倍：把脚手架当一等工程变量](2026/12-08-minimax-code-harness-engineering/)
