@@ -26,3 +26,4 @@ description: OpenAI 技术报告工程范式分析
 - 12-08 — [Update-aware reasoning — 模型在 RL 训练里考虑「我这一轮会教出什么样的下一代」，并据此改行为](2026/12-08-update-aware-reasoning/)
 - 12-09 — [Inference Water and Energy Use — 用整月电表总量当唯一真值，把每查询资源消耗做成可审计的会计问题](2026/12-09-inference-water-energy-use-audit/)
 - 12-11 — [GPT-6.3 Astra 系统卡 — 把「时间预算」做成独立评测维度，能力每越一次线就默认收紧一档权限](2026/12-11-gpt-6-3-astra-system-card/)
+- 12-14 — [Beal 猜想与算术张量几何（第 385 族）— 仓库按两三天一批长到 752 篇，更新由 Codex 开 PR 送进来](2026/12-14-beals-conjecture-family-385/)

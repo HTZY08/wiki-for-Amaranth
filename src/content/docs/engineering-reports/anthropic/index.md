@@ -37,3 +37,4 @@ description: Anthropic Claude 技术报告工程范式分析
 - 12-09 — [多智能体治理的政治经济学 — 拿人类制度史当补丁库，最后发现最好的补丁是规则本身](2026/12-09-multi-agent-political-economy/)
 - 12-10 — [Alignment Risk Update: December 2026（Model 7）— 安全主轴从「能力不能超标」换成「可监控性不能跌破」](2026/12-10-alignment-risk-update-model-7/)
 - 12-10 — [AI R&D Risk Update: December 2026 — 把「研发速度」本身做成安全变量，用延迟训练和转岗买时间](2026/12-10-ai-rd-risk-update-automated-rd/)
+- 12-08 — [Unhobbling Agent Harnesses — 每条 harness 约束都是针对旧模型的补丁，模型换代后变成纯成本](2026/12-08-unhobbling-agent-harnesses/)

@@ -37,3 +37,4 @@ description: Google DeepMind 技术报告工程范式分析
 - 12-08 — [Nano Banana 3 — 从「一次生成一张图」改成「一次编辑一层」，图像模型转向可编辑资产管线](2026/12-08-nano-banana-3-layered-editing/)
 - 12-10 — [Gemini Transcribe 1 / Live 1 — 音频族独立命名，ASR 拆成「实时电话线」与「8 小时批处理」两条产线](2026/12-10-gemini-transcribe-1/)
 - 12-10 — [AlphaFold Kinome — 从「预测一个结构」到「给每一对相互作用排名」，把弃权做成一等输出](2026/12-10-alphafold-kinome-kinase-signaling/)
+- 12-11 — [CANOS-PST / CANOS-Switch — 可微潮流求解器内嵌 GNN，把 AC 潮流优化从分钟级降到毫秒级](2026/12-11-canos-pst-canos-switch-grid-congestion/)
