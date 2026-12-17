@@ -20,3 +20,4 @@ description: MiniMax 技术报告工程范式分析
 - 12-03 — [MiniMax-M4 — 2.74T 跑在算力只有 GB300 13% 的卡上](2026/12-03-minimax-m4-msa2-mopd-compute-constraints/)
 - 12-06 — [MFlashKV — 把 KV Cache 从显存里的数据结构降级成分层存储问题，删掉数据路径上的 CPU](2026/12-06-mflashkv-ssd-kv-cache-engine/)
 - 12-08 — [MiniMax Code — 同一个 M4 换八层壳，token 差 2.8 倍：把脚手架当一等工程变量](2026/12-08-minimax-code-harness-engineering/)
+- 12-16 — [M4 的 RL 与 MOPD — 3T 参数 FP4 自采样循环里，算法只剩三行，天花板在算子对齐和优化器 ε 上](2026/12-16-m4-rl-mopd-3t-fp4/)
