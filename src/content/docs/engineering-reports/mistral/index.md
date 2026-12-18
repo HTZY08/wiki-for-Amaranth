@@ -21,3 +21,4 @@ description: Mistral AI 技术报告工程范式分析
 - 12-01 — [Voxtral Transcribe 3 技术深潜 — 用 cpWER 换掉 DER，用语义 VAD 换掉静音判停](2026/12-01-voxtral-transcribe-3-deep-dive/)
 - 12-02 — [Keyrings / TextOrca 水印 — 不动分布，把保证写进 Lean，成本压进投机解码](2026/12-02-keyrings-textorca-watermark/)
 - 12-03 — [Crashtral（Crash Dynamics）— 把语言的 scaling law 搬到碰撞仿真](2026/12-03-crashtral-physics-foundation-model/)
+- 12-17 — [Mistral 5 Nano / Flash（NemoChonk）— 不追万亿参数：7B 激活打「单位美元智能」，把自托管网络防御当筹码](2026/12-17-mistral-5-nemochonks/)
