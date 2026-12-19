@@ -41,3 +41,4 @@ description: Anthropic Claude 技术报告工程范式分析
 - 12-15 — [Evidence from scaling agents at Anthropic — 把「加多少个 agent」写成一个可拟合的 λ，14 个内部实验实测 0.38–0.91](2026/12-15-evidence-scaling-agents/)
 - 12-15 — [Active concealment of information — 把「隐瞒」做成可测的行为率：0.25% → 0.002%，白盒探针补上 CoT 里没写出来的意图](2026/12-15-active-concealment-information/)
 - 12-17 — [Claude Conjectures — 把「没人验证」做成预算问题：230 万条 lead 筛到 270 条猜想，再用 1 亿美元买实验](2026/12-17-claude-conjectures/)
+- 12-16 — [Model Hardware Standard + Arm — 把「agent 能碰什么硬件」抽成带限额的接口规范，先卖规范再卖模型](2026/12-16-model-hardware-standard-arm/)

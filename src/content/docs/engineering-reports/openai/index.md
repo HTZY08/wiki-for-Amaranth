@@ -28,3 +28,5 @@ description: OpenAI 技术报告工程范式分析
 - 12-11 — [GPT-6.3 Astra 系统卡 — 把「时间预算」做成独立评测维度，能力每越一次线就默认收紧一档权限](2026/12-11-gpt-6-3-astra-system-card/)
 - 12-14 — [Beal 猜想与算术张量几何（第 385 族）— 仓库按两三天一批长到 752 篇，更新由 Codex 开 PR 送进来](2026/12-14-beals-conjecture-family-385/)
 - 12-15 — [Dynamic Weird Machine Programming — 把推理模型放进 exploit 的运行期循环，可移植性从「发货前做完」变成「跑的时候现算」](2026/12-15-dynamic-weird-machine-programming/)
+- 12-18 — [Staying in the loop — 不测能力测「人说不说得清」：15 万 context window、L1–L5 分级，重要决策答对率 51% vs 随机 33%](2026/12-18-staying-in-the-loop-human-oversight/)
+- 12-18 — [GPT-Live-1.2 — 全双工从音频扩到视频：三路流并行，何时插话/何时转交前沿模型由模型自己定](2026/12-18-gpt-live-1-2-full-duplex-video/)

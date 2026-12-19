@@ -41,3 +41,5 @@ description: Google DeepMind 技术报告工程范式分析
 - 12-15 — [Gemini Decision 2 — 把「生成」从「判断」里拆干净：一次前向出概率，输出 token 归零](2026/12-15-gemini-decision-2/)
 - 12-16 — [Gemini Titanium — 前沿能力第一次不公开发售：七项攻防能力 + Fairwind Beacon 分级门控](2026/12-16-gemini-titanium/)
 - 12-15 — [Lyria 4 — 先出带时间戳的曲式计划再出声：把「整首重生成」换成「按小节/音轨重画」](2026/12-15-lyria-4/)
+- 12-16 — [Gemini Live 1 / Live Duplex 1 — 语音线一分二：生产引擎与共享话轮拆成两个模型，缓存折扣写进发布口径](2026/12-16-gemini-live-1-duplex-1/)
+- 12-18 — [Gemini Helium — 主力智能不变、输出 token 少 40%：把「省」写成被回滚率和多余动作指标](2026/12-18-gemini-helium/)
