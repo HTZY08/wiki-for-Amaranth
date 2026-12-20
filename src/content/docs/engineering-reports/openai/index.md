@@ -30,3 +30,4 @@ description: OpenAI 技术报告工程范式分析
 - 12-15 — [Dynamic Weird Machine Programming — 把推理模型放进 exploit 的运行期循环，可移植性从「发货前做完」变成「跑的时候现算」](2026/12-15-dynamic-weird-machine-programming/)
 - 12-18 — [Staying in the loop — 不测能力测「人说不说得清」：15 万 context window、L1–L5 分级，重要决策答对率 51% vs 随机 33%](2026/12-18-staying-in-the-loop-human-oversight/)
 - 12-18 — [GPT-Live-1.2 — 全双工从音频扩到视频：三路流并行，何时插话/何时转交前沿模型由模型自己定](2026/12-18-gpt-live-1-2-full-duplex-video/)
+- 12-18 — [From better models to faster inference with Etched — 给一份文档和数值容差，28 小时把陌生芯片的 kernel 打到 roofline 的 97%](2026/12-18-etched-kernel-optimization/)

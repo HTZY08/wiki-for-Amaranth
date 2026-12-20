@@ -19,3 +19,4 @@ description: Meta FAIR 技术报告工程范式分析
 - 12-06 — [Mini-Frontier-Lab — 把「AI 能不能自己训模型」拆成 29 道 8 卡 3 到 14 小时的题，最强 agent 达成率 3.4%](2026/12-06-mini-frontier-lab-rsi-benchmark/)
 - 12-08 — [Muse Ember 1.1 — 不追分数的迭代：把长上下文的成本曲线压平，比涨 4 分值钱](2026/12-08-muse-ember-1-1-intelligence-efficiency/)
 - 12-11 — [PSIVal — 评测单位从「一个任务」换成「几个月的模拟人生」，能力与行为合并成一个效用分](2026/12-11-psival-personal-superintelligence/)
+- 12-18 — [Muse Glimmer 1.5 — 30B dense 停在 22 GiB：4-bit KV 把 1M 上下文塞进 32GB，并把「少用 token」写成和分数同级的目标](2026/12-18-muse-glimmer-1-5-local-agentic/)
