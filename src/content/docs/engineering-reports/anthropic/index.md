@@ -43,3 +43,4 @@ description: Anthropic Claude 技术报告工程范式分析
 - 12-17 — [Claude Conjectures — 把「没人验证」做成预算问题：230 万条 lead 筛到 270 条猜想，再用 1 亿美元买实验](2026/12-17-claude-conjectures/)
 - 12-16 — [Model Hardware Standard + Arm — 把「agent 能碰什么硬件」抽成带限额的接口规范，先卖规范再卖模型](2026/12-16-model-hardware-standard-arm/)
 - 12-18 — [Expanding our safeguards on AI research — 把「不许帮你造更强的模型」写进权重：预训练全栈拦截，退路是自动降级到旧模型](2026/12-18-expanding-safeguards-ai-research/)
+- 12-09 — [The political economy of multi-agent governance — 四类集体失灵实测：指令式规则优于收费/罚分，但规则会自己增殖](2026/12-09-multi-agent-governance-political-economy/)
