@@ -44,3 +44,6 @@ description: Anthropic Claude 技术报告工程范式分析
 - 12-16 — [Model Hardware Standard + Arm — 把「agent 能碰什么硬件」抽成带限额的接口规范，先卖规范再卖模型](2026/12-16-model-hardware-standard-arm/)
 - 12-18 — [Expanding our safeguards on AI research — 把「不许帮你造更强的模型」写进权重：预训练全栈拦截，退路是自动降级到旧模型](2026/12-18-expanding-safeguards-ai-research/)
 - 12-09 — [The political economy of multi-agent governance — 四类集体失灵实测：指令式规则优于收费/罚分，但规则会自己增殖](2026/12-09-multi-agent-governance-political-economy/)
+- 12-21 — [Claude Opus 5.6 / Sonnet 5.6 System Card — 首次把 CB-2 判过线：发布被护栏覆盖率卡住，降级链成了一条可被利用的攻击路径](2026/12-21-opus-5-6-sonnet-5-6-system-card/)
+- 12-21 — [Current approach to aligning Claude — 把对齐拆成「干预」和「测量」两份账，并承认强分不等于对齐](2026/12-21-alignment-training-and-evaluations/)
+- 12-21 — [Piloting a speed limit on AI self-improvement — 14 天等待期首测：被暂停的能力研究从 12% 压到 0.3%](2026/12-21-speed-limit-ai-self-improvement/)

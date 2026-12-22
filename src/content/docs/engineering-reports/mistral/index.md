@@ -22,3 +22,4 @@ description: Mistral AI 技术报告工程范式分析
 - 12-02 — [Keyrings / TextOrca 水印 — 不动分布，把保证写进 Lean，成本压进投机解码](2026/12-02-keyrings-textorca-watermark/)
 - 12-03 — [Crashtral（Crash Dynamics）— 把语言的 scaling law 搬到碰撞仿真](2026/12-03-crashtral-physics-foundation-model/)
 - 12-17 — [Mistral 5 Nano / Flash（NemoChonk）— 不追万亿参数：7B 激活打「单位美元智能」，把自托管网络防御当筹码](2026/12-17-mistral-5-nemochonks/)
+- 12-21 — [Voxtral 3.1 — 语音模型的小版本迭代：不改价格也不放权重，用四个 SKU 卖托管](2026/12-21-voxtral-3-1/)
