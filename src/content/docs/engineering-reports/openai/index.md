@@ -32,3 +32,4 @@ description: OpenAI 技术报告工程范式分析
 - 12-18 — [GPT-Live-1.2 — 全双工从音频扩到视频：三路流并行，何时插话/何时转交前沿模型由模型自己定](2026/12-18-gpt-live-1-2-full-duplex-video/)
 - 12-18 — [From better models to faster inference with Etched — 给一份文档和数值容差，28 小时把陌生芯片的 kernel 打到 roofline 的 97%](2026/12-18-etched-kernel-optimization/)
 - 12-21 — [OpenAI Voyager / GPT-Ada — 前沿能力改成「邀请制接入」：先找合作伙伴，不进公开榜也不全量开 API](2026/12-21-voyager-gpt-ada/)
+- 12-22 — [OpenAI 安全案例更新 — 把「能不能开跑」变成三问审批，Control Room 自动卡住未覆盖负载](2026/12-22-safety-cases-update/)

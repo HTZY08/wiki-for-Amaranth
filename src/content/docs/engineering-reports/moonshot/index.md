@@ -15,3 +15,4 @@ description: Moonshot AI 技术报告工程范式分析
 - 04- — [Kimi K2.6 — Advancing Open-Source Coding](2026/04-kimi-k2-6/)
 - 06- — [Kimi K2.7 Code — 开放权重模型进入 Copilot](2026/06-12-kimi-k2-7-code/)
 - 10-24 — [Kimi K3.1 Pro — 后训练算力堆叠，架构不动](2026/10-24-kimi-k3-1-pro/)
+- 12-22 — [Kimi K3.2 Flash — 首个 Flash 档：做便宜的可并行执行体，自己先把短板写在发布页](2026/12-22-kimi-k3-2-flash/)

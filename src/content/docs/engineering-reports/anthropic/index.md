@@ -47,3 +47,4 @@ description: Anthropic Claude 技术报告工程范式分析
 - 12-21 — [Claude Opus 5.6 / Sonnet 5.6 System Card — 首次把 CB-2 判过线：发布被护栏覆盖率卡住，降级链成了一条可被利用的攻击路径](2026/12-21-opus-5-6-sonnet-5-6-system-card/)
 - 12-21 — [Current approach to aligning Claude — 把对齐拆成「干预」和「测量」两份账，并承认强分不等于对齐](2026/12-21-alignment-training-and-evaluations/)
 - 12-21 — [Piloting a speed limit on AI self-improvement — 14 天等待期首测：被暂停的能力研究从 12% 压到 0.3%](2026/12-21-speed-limit-ai-self-improvement/)
+- 12-21 — [How AI is changing AI research — 用 5,597 条工作流给自家研发打分：AL4 过半，但「决定做什么」只有 14% 自动化](2026/12-21-ai-changing-ai-research/)

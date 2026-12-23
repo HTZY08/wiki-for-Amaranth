@@ -23,3 +23,4 @@ description: Mistral AI 技术报告工程范式分析
 - 12-03 — [Crashtral（Crash Dynamics）— 把语言的 scaling law 搬到碰撞仿真](2026/12-03-crashtral-physics-foundation-model/)
 - 12-17 — [Mistral 5 Nano / Flash（NemoChonk）— 不追万亿参数：7B 激活打「单位美元智能」，把自托管网络防御当筹码](2026/12-17-mistral-5-nemochonks/)
 - 12-21 — [Voxtral 3.1 — 语音模型的小版本迭代：不改价格也不放权重，用四个 SKU 卖托管](2026/12-21-voxtral-3-1/)
+- 12-22 — [Mistral Discovery — 新开开放科学研究组：不与超算比规模，用小模型 + 论文级 benchmark 换学术界入口](2026/12-22-mistral-discovery-open-science/)
