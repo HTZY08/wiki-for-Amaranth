@@ -46,3 +46,4 @@ description: Google DeepMind 技术报告工程范式分析
 - 12-17 — [EmbeddingGemma for Biomedicine — 440M 激活参数塞进医院内网：8K 上下文替代切块，单细胞/影像/文本同一 768 维空间](2026/12-17-embeddinggemma-biomedicine/)
 - 12-18 — [Model Specializer — 给领域专家配 tuning agent，再配 Auditor 对回沙箱执行记录否决虚报指标](2026/12-18-model-specializer/)
 - 12-22 — [Gemini 回到前沿的后训练复盘 — 小模型当试验台、10 万内部工程师当评测集，CoT 不惩罚](2026/12-22-gemini-back-to-frontier-posttraining/)
+- 12-21 — [可状态化神经符号安全监督 Agent — 决策在代码里、证据在 transcript 之外，1.43% 送审](2026/12-21-security-oversight-agent/)

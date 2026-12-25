@@ -19,3 +19,4 @@ description: 智谱 AI 技术报告工程范式分析
 - 07- — [GLM-5.2 — 1M上下文开放权重的长程任务旗舰](2026/07-04-glm-5-2-1m-context-long-horizon/)
 - 08-14 — [GLM-5.3 — 只做后训练，把环境工程做成护城河](2026/08-14-glm-5-3-post-training/)
 - 11-23 — [GLM-5.4 — 不堆参数堆深度，把已训好的底座改造成循环 Transformer](2026/11-23-glm-5-4-loop-transformer/)
+- 12-23 — [GLM-5.4 开放权重 + vLLM day-0 — 78 层存储展开成 106 执行槽，零失配 RL 同日打通](2026/12-23-glm-5-4-open-weights-vllm/)

@@ -49,3 +49,5 @@ description: Anthropic Claude 技术报告工程范式分析
 - 12-21 — [Piloting a speed limit on AI self-improvement — 14 天等待期首测：被暂停的能力研究从 12% 压到 0.3%](2026/12-21-speed-limit-ai-self-improvement/)
 - 12-21 — [How AI is changing AI research — 用 5,597 条工作流给自家研发打分：AL4 过半，但「决定做什么」只有 14% 自动化](2026/12-21-ai-changing-ai-research/)
 - 12-21 — [Claude 3D Builds — 把「造不造得出来」做成第三段视图，仿真不覆盖的失效模式写进文档](2026/12-21-claude-3d-builds/)
+- 12-22 — [crypto-notes 222 篇 Claude 署名笔记 — 无公告无 PR 无人类作者，可信度交给 check.sh 与 lean 目录](2026/12-22-crypto-notes-222/)
+- 12-22 — [METR 独立评估 Agent 控制与监控 — 861 条攻击轨迹灌进生产：15% 被拦、2% 到人眼前、0 条被标可疑](2026/12-22-metr-agent-control-assessment/)

@@ -35,3 +35,4 @@ description: OpenAI 技术报告工程范式分析
 - 12-22 — [OpenAI 安全案例更新 — 把「能不能开跑」变成三问审批，Control Room 自动卡住未覆盖负载](2026/12-22-safety-cases-update/)
 - 12-21 — [GPT-Ada 游戏开发 — 让模型先造窄工具：4 小时一个可碎裂资产，再复制到 600 个物体](2026/12-21-next-generation-game-development/)
 - 12-22 — [ChatGPT for Financial Services — 自建金融检索索引，用真实交易任务训「怎么搜」](2026/12-22-chatgpt-financial-services-gpt-6-3-astra/)
+- 12-21 — [GPT-6.2 Cyber 与 Daybreak 分级 — 四类访问层级 + Hardened 只掉 2.9 点](2026/12-21-gpt-6-2-cyber-daybreak/)
