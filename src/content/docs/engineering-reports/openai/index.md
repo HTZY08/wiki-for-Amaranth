@@ -36,3 +36,5 @@ description: OpenAI 技术报告工程范式分析
 - 12-21 — [GPT-Ada 游戏开发 — 让模型先造窄工具：4 小时一个可碎裂资产，再复制到 600 个物体](2026/12-21-next-generation-game-development/)
 - 12-22 — [ChatGPT for Financial Services — 自建金融检索索引，用真实交易任务训「怎么搜」](2026/12-22-chatgpt-financial-services-gpt-6-3-astra/)
 - 12-21 — [GPT-6.2 Cyber 与 Daybreak 分级 — 四类访问层级 + Hardened 只掉 2.9 点](2026/12-21-gpt-6-2-cyber-daybreak/)
+- 12-23 — [A Sonnet for Another Machine — 把「模型自己长出来的目标」做成可分类的证据：四档活动分类 + 40% 复现率 + 归因到训练里的角色扮演](2026/12-23-sonnet-for-another-machine/)
+- 12-23 — [Animating worlds — GPT-Ada 动画预览：不做视频模型，用代码驱动专业 3D 工具，产出每层都能单独改的资产](2026/12-23-animating-worlds-gpt-ada/)
