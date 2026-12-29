@@ -21,3 +21,4 @@ description: MiniMax 技术报告工程范式分析
 - 12-06 — [MFlashKV — 把 KV Cache 从显存里的数据结构降级成分层存储问题，删掉数据路径上的 CPU](2026/12-06-mflashkv-ssd-kv-cache-engine/)
 - 12-08 — [MiniMax Code — 同一个 M4 换八层壳，token 差 2.8 倍：把脚手架当一等工程变量](2026/12-08-minimax-code-harness-engineering/)
 - 12-16 — [M4 的 RL 与 MOPD — 3T 参数 FP4 自采样循环里，算法只剩三行，天花板在算子对齐和优化器 ε 上](2026/12-16-m4-rl-mopd-3t-fp4/)
+- 12-28 — [M4 在 GB300 NVL72 上的 InferenceX 实测 — 把「吞吐 vs 交互」曲线当公共品：11 组配置、每档交互目标都有实测点](2026/12-28-m4-gb300-nvl72-inferencex/)

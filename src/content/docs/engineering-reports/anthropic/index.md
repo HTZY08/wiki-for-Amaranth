@@ -52,3 +52,4 @@ description: Anthropic Claude 技术报告工程范式分析
 - 12-22 — [crypto-notes 222 篇 Claude 署名笔记 — 无公告无 PR 无人类作者，可信度交给 check.sh 与 lean 目录](2026/12-22-crypto-notes-222/)
 - 12-22 — [METR 独立评估 Agent 控制与监控 — 861 条攻击轨迹灌进生产：15% 被拦、2% 到人眼前、0 条被标可疑](2026/12-22-metr-agent-control-assessment/)
 - 12-21 — [Claude 的宪法 v2 — 把行为规范当训练数据的生成器来维护：砍四成篇幅、判断基准换成「模范专业者」，首次给多 Agent 协作写规范](2026/12-21-claude-constitution-v2/)
+- 12-23 — [黄金图书馆（Lean 量子拓扑库）— 把风险从「证明对不对」上移到「定义对不对」：四个脚本 + 一个 faithfulness 分数](2026/12-23-golden-library-quantum-topology-lean/)
