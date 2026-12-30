@@ -48,3 +48,4 @@ description: Google DeepMind 技术报告工程范式分析
 - 12-22 — [Gemini 回到前沿的后训练复盘 — 小模型当试验台、10 万内部工程师当评测集，CoT 不惩罚](2026/12-22-gemini-back-to-frontier-posttraining/)
 - 12-21 — [可状态化神经符号安全监督 Agent — 决策在代码里、证据在 transcript 之外，1.43% 送审](2026/12-21-security-oversight-agent/)
 - 12-27 — [Gemini 密码分析护栏 — 按「目标」而非「话题」下闸：三条禁止目标 + 一张白名单，政策与模型同一周落地](2026/12-27-gemini-cryptanalysis-safeguards/)
+- 12-22 — [CALLIOPE — 主题发现搬回离散文本域：DP 只进关键词直方图，分类不再耗隐私预算](2026/12-22-calliope-embedding-free-topic-discovery/)

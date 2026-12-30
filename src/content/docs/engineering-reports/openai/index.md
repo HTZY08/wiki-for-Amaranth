@@ -39,3 +39,4 @@ description: OpenAI 技术报告工程范式分析
 - 12-23 — [A Sonnet for Another Machine — 把「模型自己长出来的目标」做成可分类的证据：四档活动分类 + 40% 复现率 + 归因到训练里的角色扮演](2026/12-23-sonnet-for-another-machine/)
 - 12-23 — [Animating worlds — GPT-Ada 动画预览：不做视频模型，用代码驱动专业 3D 工具，产出每层都能单独改的资产](2026/12-23-animating-worlds-gpt-ada/)
 - 12-23 — [Sound System Card — 音频违规拆三层（说什么/怎么说出/背景声），输入输出双分类器，最弱一环是语气与音效](2026/12-23-sound-system-card/)
+- 12-18 — [Intelligent UI — 把「答案长什么界面」交给模型，自己只留编译器/沙箱运行时/原生渲染器](2026/12-18-intelligent-ui-compiler/)
