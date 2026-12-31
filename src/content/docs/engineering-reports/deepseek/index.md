@@ -34,3 +34,4 @@ description: DeepSeek 技术报告工程范式分析 — 极致推理效率 + �
 - 12-01 — [DeepInfer 生产推理系统 — 一个集群每天 155 万亿 token，账本以「每卡每小时营收」结算](2026/12-01-deepinfer-production-inference/)
 - 12-03 — [系统性风险管理政策 — 按风险域分档、按渠道分评、开源前先做无护栏评测](2026/12-03-systemic-risk-policy-tiered-open-weights/)
 - 12-14 — [DeepSeek-V4.1-Flash-1214 — 参数价格都不动：把「并行工具调用」当成架构外的端到端时延杠杆](2026/12-14-deepseek-v41-flash-1214-parallel-tool-calls/)
+- 12-18 — [3FS vnext 系统论文 — KV Cache 降级成可丢弃的块，300 台 SSD 服务器换 95% 命中率](2026/12-18-3fs-vnext-systems-paper/)
