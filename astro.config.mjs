@@ -35,7 +35,7 @@ export default defineConfig({
         collapsed: false,
         items: [
           { label: '总览', link: 'papers/' },
-          { label: '今日最新', link: 'papers/2027-01-01' },
+          { label: '今日最新', link: 'papers/2027-01-02' },
         ],
       },
       {
