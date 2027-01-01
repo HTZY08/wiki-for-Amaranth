@@ -41,3 +41,5 @@ description: OpenAI 技术报告工程范式分析
 - 12-23 — [Sound System Card — 音频违规拆三层（说什么/怎么说出/背景声），输入输出双分类器，最弱一环是语气与音效](2026/12-23-sound-system-card/)
 - 12-18 — [Intelligent UI — 把「答案长什么界面」交给模型，自己只留编译器/沙箱运行时/原生渲染器](2026/12-18-intelligent-ui-compiler/)
 - 12-23 — [Research acceleration: The jagged frontier — 把自我改进做成月度会计，未发布模型也进能力曲线](2026/12-23-research-acceleration-jagged-frontier/)
+- 12-19 — [BSD rank 猜想（family 386）— 896 页稿件 + Lean，MIT 用 48 项 comparator 挑战 3 小时跑出判定](2026/12-19-bsd-rank-conjecture-family-386/)
+- 12-31 — [12 月 31 日批次（family 388–391）— Navier–Stokes 爆破解 / 宇宙监督失效 / 牛顿引力算量停机问题 / 19,125 页算术张量曲线](2026/12-31-navier-stokes-cosmic-censorship-arithmetic-tensor-curve/)
