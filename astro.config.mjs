@@ -20,7 +20,7 @@ export default defineConfig({
         collapsed: false,
         items: [
           { label: '总览', link: 'ai-daily/' },
-          { label: '今日最新', link: 'ai-daily/2027-01-01' },
+          { label: '今日最新', link: 'ai-daily/2027-01-02' },
           { label: '2027年1月', link: 'ai-daily/01月-2027' },
           { label: '2026年12月', link: 'ai-daily/12月-2026' },
           { label: '2026年11月', link: 'ai-daily/11月-2026' },
