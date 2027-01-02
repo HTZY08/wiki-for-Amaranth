@@ -21,5 +21,6 @@ description: ByteDance Seed 技术报告工程范式分析
 - 11-09 — [Seedream 5.5 — 图像模型把多轮编辑一致性当主指标](2026/11-09-seedream-5-5/)
 - 11-24 — [Laminar — 轨迹级异步 RL 后训练框架，把权重做成分布式参数服务](2026/11-24-laminar-async-rl-framework/)
 - 11-30 — [Seed Audio 1.5 — 把"可后期"写进模型：多参考条件、分轨输出、六分钟时间轴](2026/11-30-seed-audio-1-5/)
+- 12-08 — [DreamLite2 — 0.39B 混合 DiT：先把生成/编辑拆成两个专家再合并，4 步 1024² 手机上 2 秒出图](2026/12-08-dreamlite2-ondevice-hybrid-dit/)
 - 12-14 — [Seed3D 3.0 — 把「几何细节」做成五档算力旋钮：effort 分级、参考视图、部件级细化三个正交控制](2026/12-14-seed3d-3-0-geometry-effort/)
 - 12-16 — [Seedance 2.6 — 旗舰与 Flash 同日发：把瓶颈从「能生成」挪到「能不能商用」，版权平台+肖像权保险一起上](2026/12-16-seedance-2-6-dual-tier-ip-insurance/)
